@@ -12,5 +12,14 @@ window.FACELIORA_SITE_CONFIG = {
    * GA4_MEASUREMENT_ID: "G-XXXXXXXXXX" -> Google Analytics 4 loads only after the visitor accepts the Analytics category.
    * META_PIXEL_ID: digits only, the numeric Pixel ID from Meta Events Manager -> Meta Pixel loads only after the visitor accepts the Marketing category. */
   GA4_MEASUREMENT_ID: "G-TW5N9F6FZH",
-  META_PIXEL_ID: ""
+  META_PIXEL_ID: "",
+  /* INTERNATIONAL (/en/) contact + pricing. Used by contact-intl.js. Empty = that item is NOT shown.
+   * TODO(Jet) WHATSAPP_URL: "https://wa.me/<country code + number, digits only>" e.g. "https://wa.me/6681xxxxxxx"
+   * TODO(Jet) BOOKING_URL: Calendly / Google Calendar / Cal.com booking link (https)
+   * CONTACT_EMAIL: shown on every /en/ contact row (defaults to hello@faceliora.com)
+   * TODO(Jet) USD_PRICES: plain numbers in US dollars, no symbol. Empty = page shows "Quoted in US dollars" + Book a demo. */
+  WHATSAPP_URL: "",
+  BOOKING_URL: "",
+  CONTACT_EMAIL: "hello@faceliora.com",
+  USD_PRICES: { plan30: "", plan30Extra: "", unlimited: "" }
 };

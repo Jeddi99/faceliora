@@ -9,7 +9,7 @@
 
   function parse(s) {
     s = String(s == null ? '' : s).replace(/[๐-๙]/g, function (d) { return TH_DIGITS.indexOf(d); })
-      .replace(/[,\s฿%]/g, '').replace(/^\+/, '');
+      .replace(/US\$|[,\s฿$%]/g, '').replace(/^\+/, '');
     if (s === '') return { empty: true };
     if (!/^-?\d+(\.\d+)?$/.test(s)) return { bad: 'nan' };
     return { n: parseFloat(s) };
@@ -17,7 +17,7 @@
   function fmt(n, lang, dec) {
     return n.toLocaleString(lang === 'en' ? 'en-US' : 'th-TH', { minimumFractionDigits: dec || 0, maximumFractionDigits: dec || 0 });
   }
-  function baht(n, lang) { return (n < 0 ? '\u2212' : '') + '\u0e3f' + fmt(Math.abs(n), lang, 0); }
+  function baht(n, lang) { return (n < 0 ? '\u2212' : '') + (lang === 'en' ? 'US$' : '\u0e3f') + fmt(Math.abs(n), lang, 0); } /* /en/ = USD, /th/ = THB */
   function round1(n) { return Math.round((n + 1e-9) * 10) / 10; }
 
   /* v.fee is typed by the clinic (from its quote); null/undefined = not entered, nothing fee-related is computed. */
