@@ -34,3 +34,6 @@ Offered to aesthetic clinics in any country. Software and website in English and
 - General and demo requests: hello@faceliora.com (email) or the demo form on https://faceliora.com/en/contact/
 - Privacy: privacy@faceliora.com
 - Faceliora team, Mueang Ubon Ratchathani 34000, Thailand
+
+## Comparisons
+- Faceliora vs Crisalix (face-focused, iPhone scan, USD pricing): https://faceliora.com/en/compare/crisalix/
