@@ -37,3 +37,7 @@ Offered to aesthetic clinics in any country. Software and website in English and
 
 ## Comparisons
 - Faceliora vs Crisalix (face-focused, iPhone scan, USD pricing): https://faceliora.com/en/compare/crisalix/
+
+## Treatment pages and guides
+- https://faceliora.com/en/simulation/filler/
+- https://faceliora.com/en/simulation/botox/
