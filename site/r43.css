@@ -54,7 +54,7 @@
 .r43-summary li{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:14px}
 .r43-summary a{color:var(--r43-err-ink);font-weight:700;text-underline-offset:3px;min-height:24px}
 .r43-net{margin:20px 0 0;padding:20px;border:1px solid var(--r43-err);border-left-width:6px;border-radius:var(--r43-radius);background:var(--r43-err-bg)}
-.r43-net h3{margin:0 0 4px;font-weight:700;font-size:18px;color:var(--r43-err-ink)}
+.r43-net h3,.r43-net h2{margin:0 0 4px;font-weight:700;font-size:18px;color:var(--r43-err-ink)}
 .r43-net p{margin:0 0 12px;color:var(--r43-err-ink2);font-size:15px}
 .r43-net .r43-actions{gap:12px}
 .r43-ok{padding:28px;border:1px solid var(--r43-ok-line);border-left-width:6px;border-radius:var(--r43-radius);background:var(--r43-ok-bg)}
