@@ -5,8 +5,8 @@
 /* Hallmark · v2.0.0 · theme: custom inherited R4-A Quiet cinema (R14 tokens unchanged) · idea: one Home, three structures for the owner to choose from · genre: editorial · job: understand Faceliora in five seconds, then take the personal or clinic path · posture: Full palette · shared chrome for R15 options A, B and C */
 /* Hallmark · pre-emit critique: P4 H4 E4 S4 R4 V4 · weakest: H, three options must differ in structure while sharing one approved world; tokens shared here, structure lives in a.css, b.css, c.css */
 /* Hallmark · answered F15 · one capped 1440 container, 40px column gap, 4px control radius, one teal primary (reversed light on photographs) as R12 and R14 */
-@font-face{font-family:Manrope;src:url('assets/Manrope.ttf');font-weight:200 800;font-display:swap}
-@font-face{font-family:Thai;src:url('assets/NotoSansThai.ttf');font-weight:100 900;font-display:swap;unicode-range:U+0E00-0E7F}
+@font-face{font-family:Manrope;src:url('assets/Manrope.woff2') format("woff2"),url('assets/Manrope.ttf') format("truetype");font-weight:200 800;font-display:swap}
+@font-face{font-family:Thai;src:url('assets/NotoSansThai.woff2') format("woff2"),url('assets/NotoSansThai.ttf') format("truetype");font-weight:100 900;font-display:swap;unicode-range:U+0E00-0E7F}
 :root{
  --font-body:Manrope,Thai,sans-serif;--font-display:Manrope,Thai,sans-serif;
  --color-paper:#f5f8f8;--color-ink:#193335;--color-muted:#3f5c5f;--color-rule:#8b9c9c;--color-hairline:#c9d6d6;--color-field:#e0eded;

@@ -25,9 +25,12 @@ Simulations are images for communication. They are not a diagnosis, a prediction
 - [บทความ](https://faceliora.com/th/insights/)
 
 ## Pricing
-Pricing is quoted per clinic. Contact us for pricing: https://faceliora.com/en/demo/ (or hello@faceliora.com).
+Faceliora Clinic is sold per clinic per month in US dollars (USD), with two plans: a 30-case plan (30 cases included, each extra case charged) and an unlimited plan. A case is one photo upload. Exact prices are confirmed in a quote after a demo: https://faceliora.com/en/pricing/ and https://faceliora.com/en/demo/
+
+## Markets
+Offered to aesthetic clinics in any country. Software and website in English and Thai. Demos by video call.
 
 ## Contact
-- General and demo requests: hello@faceliora.com
+- General and demo requests: hello@faceliora.com (email), WhatsApp and video-call booking listed on https://faceliora.com/en/contact/
 - Privacy: privacy@faceliora.com
 - Faceliora team, Mueang Ubon Ratchathani 34000, Thailand

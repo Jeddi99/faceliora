@@ -5,8 +5,8 @@
 /* Hallmark · dismissed 77 · Faceliora Home is a concise four-offer index within five genuine page types; adding six marketing sections would duplicate the dedicated pages */
 /* Hallmark · answered F4 · one teal primary; reversed light primary on the photographic hero preserves selected A and readable contrast */
 /* Hallmark · answered F15 · shared capped container and 40px section grid gap, 4px controls; hero primary reverses on dark */
-@font-face{font-family:Manrope;src:url('assets/Manrope.ttf');font-weight:200 800;font-display:swap}
-@font-face{font-family:Thai;src:url('assets/NotoSansThai.ttf');font-weight:100 900;font-display:swap;unicode-range:U+0E00-0E7F}
+@font-face{font-family:Manrope;src:url('assets/Manrope.woff2') format("woff2"),url('assets/Manrope.ttf') format("truetype");font-weight:200 800;font-display:swap}
+@font-face{font-family:Thai;src:url('assets/NotoSansThai.woff2') format("woff2"),url('assets/NotoSansThai.ttf') format("truetype");font-weight:100 900;font-display:swap;unicode-range:U+0E00-0E7F}
 :root{
  --font-body:Manrope,Thai,sans-serif;--font-display:Manrope,Thai,sans-serif;
  --color-paper:#f5f8f8;--color-ink:#193335;--color-muted:#3f5c5f;--color-rule:#8b9c9c;--color-field:#e0eded;
