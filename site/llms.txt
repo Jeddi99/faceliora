@@ -31,6 +31,6 @@ Faceliora Clinic is sold per clinic per month in US dollars (USD), with two plan
 Offered to aesthetic clinics in any country. Software and website in English and Thai. Demos by video call.
 
 ## Contact
-- General and demo requests: hello@faceliora.com (email), WhatsApp and video-call booking listed on https://faceliora.com/en/contact/
+- General and demo requests: hello@faceliora.com (email) or the demo form on https://faceliora.com/en/contact/
 - Privacy: privacy@faceliora.com
 - Faceliora team, Mueang Ubon Ratchathani 34000, Thailand
